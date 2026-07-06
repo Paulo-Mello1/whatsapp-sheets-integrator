@@ -1,11 +1,8 @@
-# Ignora a pasta pesada de bibliotecas (o GitHub vai ler só o package.json)
 node_modules/
 
-# Ignora a pasta com a sua sessão e QR Code do WhatsApp
+
 auth_info_baileys/
 
-# Ignora o cofre de senhas
 .env
 
-# Ignora arquivos de log e erros do sistema
 npm-debug.log
